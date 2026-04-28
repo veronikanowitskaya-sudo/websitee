@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космический Кролик</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div id="ui">
+            <div id="score">Перепрыгнуто морковок: 0</div>
+            <div id="highScore">Рекорд: 0</div>
+            <div id="instructions">
+                Нажми ПРОБЕЛ или кликни для прыжка
+            </div>
+        </div>
+        <div id="startScreen" class="screen">
+            <h1>Космический Кролик</h1>
+            <p>Перепрыгивай через морковки на Луне!</p>
+            <button id="startButton">Начать игру</button>
+        </div>
+        <div id="gameOverScreen" class="screen hidden">
+            <h1>Игра окончена!</h1>
+            <p>Перепрыгнуто морковок: <span id="finalScore">0</span></p>
+            <button id="restartButton">Играть снова</button>
+        </div>
+    </div>
+
+    <!-- Подсказка по настройке изображений -->
+    <div id="imageSetup" class="setup-panel">
+        <h3>Настройка изображений</h3>
+        <p>Замените ссылки ниже на свои изображения:</p>
+        <div class="image-input">
+            <label>Фон (рекомендуется 1600x400px):</label>
+            <input type="text" id="bgImageInput" value="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=1600">
+        </div>
+        <div class="image-input">
+            <label>Кролик (рекомендуется 60x80px):</label>
+            <input type="text" id="heroImageInput" value="">
+        </div>
+        <div class="image-input">
+            <label>Морковка (рекомендуется 30x40px):</label>
+            <input type="text" id="carrotImageInput" value="">
+        </div>
+        <button id="updateImages">Обновить изображения</button>
+        
+        <div class="sound-controls">
+            <h4>Звуки</h4>
+            <label>
+                <input type="checkbox" id="soundToggle" checked> Включить звуки
+            </label>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
